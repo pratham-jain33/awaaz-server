@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon-192.png">
+  <link rel="apple-touch-icon" href="/icon-192.png">
+  <link rel="stylesheet" href="/app.css">
+  <title>Awaaz</title>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#/">AWAAZ</a>
+    <nav><a href="#/progress">Progress</a> <a href="#/settings">Settings</a></nav>
+  </header>
+  <main id="app">Loading…</main>
+  <!-- config.js first: it defines the server address and the service-worker rules. -->
+  <script src="/config.js" type="module"></script>
+  <!-- ads.js next: it only defines window.AwaazAds, so app.js can use it at once. -->
+  <script src="/ads.js" type="module"></script>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "appId": "com.prathamjain.awaaz",
+  "appName": "Awaaz",
+  "webDir": "web",
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  }
+}

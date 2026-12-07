@@ -1,0 +1,8 @@
+# Netlify honours this file on drag-and-drop deploys as well as Git builds.
+# app-ads.txt must be plain text at the site root, with no redirect in front of it.
+/app-ads.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=300
+
+/index.html
+  Cache-Control: public, max-age=300

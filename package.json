@@ -1,0 +1,19 @@
+{
+  "name": "awaaz",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Awaaz - daily current-affairs reading, thinking and speaking practice",
+  "scripts": {
+    "sync": "cap sync android",
+    "open": "cap open android",
+    "apk": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor-community/admob": "8.5.1",
+    "@capacitor/android": "8.6.3",
+    "@capacitor/core": "8.6.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.3"
+  }
+}

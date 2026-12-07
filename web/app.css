@@ -1,0 +1,61 @@
+/* E-ink look: white paper, black ink, serif type, hairlines. No colour, no shadows, no radius, no animation. */
+:root { --ink:#000; --paper:#fff; --soft:#555; --line:#000; }
+* { box-sizing: border-box; border-radius: 0; }
+html { background: var(--paper); color: var(--ink); }
+body {
+  margin: 0 auto; max-width: 38rem; padding: 1rem 1rem 6rem;
+  font: 18px/1.6 Charter, "Iowan Old Style", Georgia, "Times New Roman", serif;
+  -webkit-text-size-adjust: 100%;
+}
+header { display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid var(--line); padding-bottom:.5rem; margin-bottom:1.5rem; }
+.brand { font-weight:700; letter-spacing:.25em; text-decoration:none; color:var(--ink); }
+nav a { margin-left:1rem; font-size:.85rem; }
+a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+h1 { font-size:1.55rem; line-height:1.25; margin:.2rem 0 1rem; font-weight:700; }
+h2 { font-size:.8rem; letter-spacing:.18em; text-transform:uppercase; margin:2rem 0 .6rem; padding-bottom:.25rem; border-bottom:1px solid var(--line); font-weight:700; }
+p { margin:.5rem 0; }
+ul { padding-left:1.1rem; margin:.4rem 0; } li { margin:.3rem 0; }
+.soft { color: var(--soft); font-size:.9rem; }
+.label { font-size:.75rem; letter-spacing:.15em; text-transform:uppercase; color:var(--soft); }
+.row { display:flex; gap:.75rem; flex-wrap:wrap; margin:1rem 0; }
+button, .btn {
+  font: inherit; font-size:.95rem; background:var(--paper); color:var(--ink);
+  border:1px solid var(--line); padding:.6rem 1rem; cursor:pointer; text-decoration:none; display:inline-block;
+  min-height:44px; -webkit-appearance:none;
+}
+button.primary, .btn.primary { background:var(--ink); color:var(--paper); }
+button:disabled { opacity:.4; }
+button:active { background:var(--ink); color:var(--paper); }
+textarea, input[type=password], input[type=text], input[type=email] {
+  width:100%; font:inherit; font-size:1rem; padding:.6rem; border:1px solid var(--line); background:var(--paper); color:var(--ink);
+}
+textarea { min-height:5.5rem; resize:vertical; }
+.item { display:block; text-decoration:none; color:var(--ink); border:1px solid var(--line); padding:.8rem 1rem; margin:.7rem 0; }
+.item:active { background:var(--ink); color:var(--paper); }
+.item .top { display:flex; justify-content:space-between; align-items:flex-start; gap:.6rem; }
+.item .score { border:1px solid var(--line); padding:0 .4rem; font-weight:700; line-height:1.45; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.item .score .of { font-weight:400; font-size:.72rem; color:var(--soft); }
+.item:active .score .of { color:inherit; }
+.item .t { font-weight:700; display:block; margin:.1rem 0; }
+.item .m { font-size:.85rem; color:inherit; opacity:.75; }
+table { width:100%; border-collapse:collapse; font-size:.95rem; }
+td, th { border-bottom:1px solid var(--line); padding:.35rem .2rem; text-align:left; vertical-align:top; }
+td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.big { font-size:3.2rem; line-height:1; font-weight:700; }
+.box { border:1px solid var(--line); padding:.8rem 1rem; margin:.8rem 0; }
+.hint { border-left:3px solid var(--ink); padding:.2rem .8rem; margin:.5rem 0; }
+.field { margin:1.2rem 0; }
+.field .top { display:flex; justify-content:space-between; align-items:center; }
+.rec { display:inline-block; background:var(--ink); color:var(--paper); padding:.1rem .6rem; font-variant-numeric:tabular-nums; }
+.bar { font-family: monospace; letter-spacing:-1px; }
+.q { font-size:1.35rem; line-height:1.4; margin:1rem 0 1.5rem; }
+.center { text-align:center; }
+.recbtn { width:100%; min-height:72px; font-size:1.1rem; }
+details { border-bottom:1px solid var(--line); padding:.5rem 0; } summary { cursor:pointer; }
+audio { width:100%; }
+/* Rewarded ad surface. Full page, paper and ink, no colour, no motion. */
+.admask { position:fixed; inset:0; background:var(--paper); z-index:50; display:flex; align-items:center; justify-content:center; padding:1rem; }
+.adbox { border:1px solid var(--line); padding:1.2rem; max-width:26rem; width:100%; }
+.adprog { font-family:monospace; letter-spacing:-1px; font-size:1.1rem; }
+code { font-family:monospace; font-size:.8rem; word-break:break-all; }
+@media (prefers-reduced-motion: no-preference) { * { transition:none !important; animation:none !important; } }
